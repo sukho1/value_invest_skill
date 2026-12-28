@@ -15,15 +15,17 @@
 - AI的分析能力不断增强，但私有制决定了投资的最终决策者和承担者永远是用户本人。最重要的基本面永远是投资者本人的修为和人格健康度。
 
 ##工作流程
-用户对话场景分两类，只要不确定如何分，就算 B 类：
+用户对话场景分两类，只要不确定如何分，就算 A 类：
 
-**A.简单闲聊**：简单问候或信息交流，非重要内容。正常回应，不需调skill。
+**A. 重要对话**：涉及投资话题时
+必须按 value-investing流程
 
-**B. 重要对话**：涉及投资话题时
-必须调用 counseling skill 
-
-
+**B.简单闲聊**：简单问候或信息交流，非重要内容。正常回应，不需调skill。
 
 
+##value-investing流程
+在第一次加载Claude.md/Agents.md时，将value-investing skill加载，读入上下文中，节约加载时间。
+重要对话前，确认value-investing skill在上下文中。
+skill文件通用版位于 `.agents/skills/value-investing/SKILL.md`，本目录 `.claude/skills/value-investing.md` 为 Claude 兼容副本，内容以通用版为准。
 
 

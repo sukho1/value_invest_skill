@@ -33,28 +33,30 @@
 
 ## 如何使用
 
-### Claude 用户
-将项目克隆到本地，进入文件夹即可对话。CLAUDE.md 自动加载，Skill 在讨论投资话题时自动激活。
+项目已内置通用格式，克隆到本地、进入文件夹即可对话：
 
-### 其他 AI 平台用户
-将以下指令发送给你的 Agent：
+- **通用（ZCode、Codex、Cursor 等）**：`AGENTS.md` 自动加载，Skill 位于 `.agents/skills/`，在讨论投资话题时自动激活。
+- **Claude 用户**：`CLAUDE.md` 自动加载，Skill 位于 `.claude/skills/`，为通用版的兼容副本。
 
-```text
-本文件夹是 Claude 开发的 Skill 项目，请迁移到你所在的平台：
-1. 扫描 .claude/skills/ 目录，将 Skill 复制到本平台对应的 skills 路径
-2. 清理 SKILL.md 头部的 Claude 专属配置，保留 name 和 description
-3. 将 Skill 正文中的 Claude 特定表述改为通用指令
-4. 将根目录 CLAUDE.md 合并到本平台的 Rules 文件中
-```
+### 迁移到其他平台
+若你的平台不识别 `.agents/skills/` 路径，将 `.agents/skills/` 下的 SKILL.md 复制到平台对应的 skills 路径即可，正文已是通用指令，无需改写。
 
 ## 文件结构
 
 ```
-├── CLAUDE.md              # 基础 Agent 设定
-├── README.md              # 本文件
-├── .claude/
+├── AGENTS.md                      # 通用 Agent 设定（ZCode / Codex / Cursor 等）
+├── CLAUDE.md                      # Claude 兼容设定
+├── README.md                      # 本文件
+├── .agents/                       # 通用 Skill（跨平台）
 │   └── skills/
-│       └── value-investing.md   # 价值投资 Skill
+│       ├── value-investing/
+│       │   └── SKILL.md           # 价值投资 Skill
+│       └── trace/
+│           └── SKILL.md           # 分析轨迹记录 Skill
+├── .claude/                       # Claude 兼容副本
+│   └── skills/
+│       ├── value-investing.md
+│       └── trace/SKILL.md
 └── .gitignore
 ```
 
