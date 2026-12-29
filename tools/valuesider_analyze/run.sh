@@ -14,6 +14,9 @@ touch "$DONE" "$FAIL"
 export IS_SANDBOX=1
 export CLAUDE_CODE_MAX_CONTEXT_TOKENS=131072
 export PATH="/root/bin:$PATH"
+# 可选：MODEL=codex/gpt-6.2-sol 等显式指定单模型；不设时沿用 magpie 默认路由。
+MODEL_ARGS=()
+[ -n "${MODEL:-}" ] && MODEL_ARGS=(--model "$MODEL")
 
 python3 - "$CSV" > "$OUT/queue.tsv" <<'PY'
 import csv, sys
@@ -31,7 +34,7 @@ run_one() {
   for attempt in 1 2; do
     sed -e "s|__TICKER__|$ticker|g" -e "s|__NAME__|$name|g" -e "s|__GURUS__|$gurus|g" \
       "$ROOT/tools/valuesider_analyze/prompt.md.tmpl" > "$prompt"
-    ( cd "$ROOT" && timeout 1500 claude -p --dangerously-skip-permissions < "$prompt" > "$out" 2> "$log" )
+    ( cd "$ROOT" && timeout 1500 claude -p ${MODEL_ARGS[@]+"${MODEL_ARGS[@]}"} --dangerously-skip-permissions < "$prompt" > "$out" 2> "$log" )
     rc=$?
     chars=$(wc -m < "$out")
     if [ "$rc" -eq 0 ] && grep -q '^VERDICT:' "$out" && grep -q '第一部分' "$out" && grep -q '第二部分' "$out" && [ "$chars" -ge 600 ]; then
