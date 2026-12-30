@@ -1,0 +1,197 @@
+1	MSFT	Microsoft Corp	37
+2	AMZN	Amazon.com Inc	35
+3	GOOGL	Alphabet Inc, CL-A	33
+4	META	Meta Platforms Inc	33
+5	V	Visa Inc, CL-A	29
+6	GOOG	Alphabet Inc, CL-C	28
+7	TSM	Taiwan Semiconductor Manufacturing	25
+8	MA	Mastercard Inc	22
+9	AAPL	Apple Inc	20
+10	BRK-B	Berkshire Hathaway Inc	19
+11	UNH	UnitedHealth Group Incorporated	18
+12	DIS	Walt Disney Company	15
+13	NVDA	NVIDIA Corp	15
+14	ORCL	Oracle Corp	15
+15	JPM	JPMorgan Chase & Co	14
+16	MCO	Moodys Corp	14
+17	SPGI	S&P Global Inc	14
+18	BAC	Bank of America Corp	13
+19	BRK-A	Berkshire Hathaway Inc	13
+20	COF	Capital One Financial Corp	12
+21	WFC	Wells Fargo & Company	12
+22	AON	Aon PLC	11
+23	CMCSA	Comcast Corp	11
+24	UBER	Uber Technologies Inc	11
+25	CRM	Salesforce Inc	10
+26	ELV	Elevance Health Inc	10
+27	PGR	Progressive Corp	10
+28	SUNB	Sunbelt Rentals Holdings, Inc	10
+29	AMAT	Applied Materials Inc	9
+30	ASML	ASML Holding N.V. New York Registry Shares	9
+31	AVGO	Broadcom Inc	9
+32	AXP	American Express Company	9
+33	BABA	Alibaba Group Holding Ltd	9
+34	C	Citigroup Inc	9
+35	JNJ	Johnson & Johnson	9
+36	SCHW	Charles Schwab Corp	9
+37	TMO	Thermo Fisher Scientific Inc	9
+38	ZTS	Zoetis Inc	9
+39	ADBE	Adobe Inc	8
+40	BMY	Bristol-Myers Squibb Company	8
+41	CI	The Cigna Group	8
+42	CVX	Chevron Corp	8
+43	ICE	Intercontinental Exchange Inc	8
+44	MELI	MercadoLibre Inc	8
+45	PEP	PepsiCo Inc	8
+46	VEEV	Veeva Systems Inc, CL-A	8
+47	VZ	Verizon Communications Inc	8
+48	ABT	Abbott Laboratories	7
+49	CBRE	CBRE Group Inc, CL-A	7
+50	COP	ConocoPhillips	7
+51	DHR	Danaher Corp	7
+52	EFX	Equifax Inc	7
+53	FDX	FedEx Corp	7
+54	FERG	Ferguson Enterprises Inc	7
+55	FISV	Fiserv, Inc	7
+56	GE	GE Aerospace	7
+57	IBKR	Interactive Brokers Group Inc	7
+58	KHC	The Kraft Heinz Company	7
+59	KKR	KKR & Co Inc	7
+60	LYV	Live Nation Entertainment Inc	7
+61	NFLX	Netflix Inc	7
+62	PFE	Pfizer Inc	7
+63	SPOT	SPOTIFY TECHNOLOGY SA	7
+64	ABBV	AbbVie Inc	6
+65	ACN	Accenture plc	6
+66	ADIG	ADI Global Distribution Inc	6
+67	AJG	Arthur J Gallagher & Co	6
+68	ALLY	Ally Financial Inc	6
+69	BA	The Boeing Company	6
+70	BNY	The Bank of New York Mellon Corp	6
+71	CME	CME Group Inc	6
+72	CPNG	Coupang LLC	6
+73	CPRT	Copart Inc	6
+74	CROX	Crocs Inc	6
+75	CTSH	Cognizant Technology Solutions Corp, CL-A	6
+76	CVNA	Carvana Co	6
+77	FICO	Fair Isaac Corp	6
+78	GEHC	GE HealthCare Technologies Inc	6
+79	GEV	GE Vernova LLC	6
+80	INTU	Intuit Inc	6
+81	KO	The Coca-Cola Company	6
+82	LEN	Lennar Corp	6
+83	MEDP	Medpace Holdings Inc	6
+84	MRK	Merck & Company Inc	6
+85	MSCI	MSCI Inc	6
+86	PDD	PDD Holdings Inc	6
+87	PM	Philip Morris International Inc	6
+88	PYPL	PayPal Holdings Inc	6
+89	REZI	Resideo Technologies Inc	6
+90	SE	Sea Ltd	6
+91	SPY	State Street SPDR S&P 500 ETF Trust	6
+92	TDG	Transdigm Group Incorporated	6
+93	TRU	TransUnion	6
+94	TSN	Tyson Foods Inc	6
+95	TXN	Texas Instruments Incorporated	6
+96	USB	U.S. Bancorp	6
+97	XOM	ExxonMobil Holdings Corp	6
+98	ADI	Analog Devices Inc	5
+99	BAX	Baxter International Inc	5
+100	BKNG	Booking Holdings Inc	5
+101	BN	Brookfield Corp	5
+102	CNSWF	CONSTELLATION SOFTWARE INC	5
+103	DVN	Devon Energy Corp	5
+104	FWONK	Liberty Media Corp Series C Liberty Formula One	5
+105	GM	General Motors Company	5
+106	GPC	Genuine Parts Co	5
+107	GSK	GSK plc	5
+108	ICLR	ICON PLC	5
+109	IT	Gartner Inc	5
+110	LEN-B	Lennar Corp	5
+111	LFUS	Littelfuse Inc	5
+112	MDLN	Medline Inc, CL-A	5
+113	MICC	The Magnum Ice Cream Company N.V	5
+114	MKL	Markel Corp	5
+115	MLM	Martin Marietta Materials Inc	5
+116	MS	Morgan Stanley	5
+117	PAYC	Paycom Software, Inc	5
+118	PG	Procter & Gamble Company	5
+119	PVH	PVH Corp	5
+120	RACE	FERRARI NV	5
+121	RKT	Rocket CompaniesInc	5
+122	RTX	RTX Corp	5
+123	SAP	SAP SE-SPONSORED ADR	5
+124	SHW	Sherwin-Williams Co	5
+125	SLB	Schlumberger NV	5
+126	SPCX	Space Exploration Technologies Corp	5
+127	UNP	Union Pacific Corp	5
+128	UPS	United Parcel Service Inc	5
+129	VRSK	Verisk Analytics Inc	5
+130	ZBH	Zimmer Biomet Holdings Inc	5
+131	A	Agilent Technologies Inc	4
+132	ABNB	AirbnbInc	4
+133	APD	Air Products and Chemicals Inc	4
+134	APG	Api GroupCorp	4
+135	APH	Amphenol Corp	4
+136	ARW	Arrow Electronics Inc	4
+137	AVTR	Avantor Inc	4
+138	AZN	AstraZeneca PLC	4
+139	BDX	Becton Dickinson and Company	4
+140	BLDR	Builders FirstSource Inc	4
+141	BLK	BlackRock Inc	4
+142	BSX	Boston Scientific Corp	4
+143	CB	Chubb Ltd	4
+144	CNH	CNH Industrial N.V	4
+145	CNI	Canadian National Railway Company	4
+146	CP	Canadian Pacific Kansas City Limited	4
+147	CRH	CRH PLC	4
+148	CSGP	CoStar Group Inc	4
+149	CVS	CVS Health Corp	4
+150	DASH	DoorDash, Inc, CL-A	4
+151	DHI	DR Horton Inc	4
+152	EBAY	eBay Inc	4
+153	ECL	Ecolab Inc	4
+154	EMBJ	Embraer S.A	4
+155	FBIN	Fortune Brands Innovations Inc	4
+156	G	GENPACT LTD	4
+157	HD	The Home Depot Inc	4
+158	HEI-A	HEICO Corp	4
+159	HUM	Humana Inc	4
+160	IDXX	IDEXX Laboratories Inc	4
+161	ISRG	Intuitive Surgical Inc	4
+162	JLL	Jones Lang LaSalle Incorporated	4
+163	KEYS	Keysight Technologies Inc	4
+164	KSPI	Joint Stock Company Kaspi.kz	4
+165	LH	Labcorp Holdings Inc	4
+166	LLY	Eli Lilly and Company	4
+167	LRCX	Lam Research Corp	4
+168	LULU	Lululemon Athletica Inc	4
+169	MCD	McDonalds Corp	4
+170	MDT	Medtronic PLC	4
+171	MGA	Magna International Inc	4
+172	MHK	Mohawk Industries Inc	4
+173	MRSH	Marsh & McLennan Companies, Inc	4
+174	MSGK	MSG Knickerbockers Corp	4
+175	MSI	Motorola Solutions Inc	4
+176	NKE	Nike Inc	4
+177	NOW	ServiceNow Inc	4
+178	OLN	Olin Corp	4
+179	ONON	ON HOLDING AG, CL-A	4
+180	OSK	Oshkosh Corp	4
+181	OXY	Occidental Petroleum Corp	4
+182	REGN	Regeneron Pharmaceuticals Inc	4
+183	ROL	Rollins Inc	4
+184	SOLV	Solventum Corp	4
+185	TECH	Bio-Techne Corp	4
+186	TEL	TE Connectivity Ltd	4
+187	TLN	Talen Energy Corp	4
+188	TSLA	Tesla Inc	4
+189	TYL	Tyler Technologies Inc	4
+190	UHAL-B	U-Haul Holding Company	4
+191	UL	Unilever PLC ADR	4
+192	VMC	Vulcan Materials Company	4
+193	VTRS	Viatris Inc	4
+194	WAT	Waters Corp	4
+195	WM	Waste Management Inc	4
+196	WMT	Walmart Inc	4
+197	WTW	Willis Towers Watson PLC	4
