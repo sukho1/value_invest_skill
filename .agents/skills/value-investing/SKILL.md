@@ -96,6 +96,16 @@ description: 投资讨论时触发。价值投资精髓框架，不是财务分�
 
 
 
+## 数据来源：valuesider 共同持股清单
+
+- 页面 `valuesider.com/screener/holdings`，公开免登录，默认每页 50 行、按持有人数降序。现成清单在 `knowledge/`：`valuesider_holdings_gt3_2026-12-28.csv`（>3）、`valuesider_holdings_eq3_2026-12-30.csv`（=3，121 只）、`valuesider_holdings_eq2_2026-12-30.csv`（=2，305 只）。
+- **别用 `?page=N` 硬翻页**：持有人数相同的行每次请求顺序都会打乱，逐页抓必漏（实测翻 31 页只得 997/1530 行，高分段也漏了 14 只）。
+- 正确做法走 Livewire 服务端筛选：GET 页面取含 `tableFilters` 的 `wire:snapshot` 和 `csrf-token`，POST 到 `/livewire-<hash>/update`，body 为 `{"_token":…,"components":[{"snapshot":…,"updates":{"tableFilters":{"number-of-gurus":{"min":"3","max":"3"}}},"calls":[]}]}`；再用返回的 snapshot 发一次 `{"tableRecordsPerPage":500}`，一次拿全（服务端已过滤，值全部与筛选一致）。
+- 每行 11 个 `<td>`：ticker、名称、持有人数、占组合比、均价、现价差、最小/最大组合比、最小/最大/合计市值。
+- 批量判断用 `tools/valuesider_analyze/run.sh`，`CSV`/`MODEL`/`OUT`/`CONC` 四个环境变量控制输入、模型、输出目录与并发。
+
+
+
 ## 输出格式模板
 
 ```
